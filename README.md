@@ -1,3 +1,12 @@
+# as-calls
+
+Ansible Messenger — библиотека голосовых и видеозвонков.
+
+> [!NOTE]
+> **Происхождение кода.** Форк [ali-fareed/tgcalls](https://github.com/ali-fareed/tgcalls), который сопровождает проект Ansible Messenger. Сведения об авторах и лицензиях приведены в исходной документации.
+
+## Документация исходного проекта
+
 # Telegram Calls Library
 
 Copyright (c) 2020 The Telegram Calls Library Authors.
